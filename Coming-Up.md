@@ -1,1 +1,5 @@
-Coming up is a server to allow multi user connections to an open world. The server will be minimilistic using PHP and MYSQL with no dependencies. It will allow messaging, actions and visualizing players near the user.
+Include an NPC on the server.
+
+Include quests on the server.
+
+Create a second demo game.
